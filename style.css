@@ -47,6 +47,7 @@ h1{
     font-size: 20px;
     font-weight: 500;
     font-family: 'Poppins', sans-serif;
+    cursor: pointer;
 }
 .clear{
     background-color: #FF0066;
