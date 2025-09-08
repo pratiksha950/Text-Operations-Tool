@@ -1,9 +1,15 @@
 const inputElement=document.getElementById("input");
 const resultPara=document.getElementsByClassName("Result")[0];
 
-const upperCase=()=>{}
-const lowerCase=()=>{}
-const reverse=()=>{}
+const upperCase=()=>{
+    resultPara.innerText=inputElement.value.toUpperCase();
+}
+const lowerCase=()=>{
+    resultPara.innerText=inputElement.value.toLowerCase();
+}
+const reverse=()=>{
+     resultPara.innerText=inputElement.value.split("").reverse().join("");
+}
 const textLength=()=>{
     resultPara.innerText=`length ${inputElement.value.length}`
 }
